@@ -1,0 +1,75 @@
+/* Styling untuk keseluruhan halaman */
+body {
+    /* Gradasi gelap ke biru tua yang sangat dalam */
+    background: radial-gradient(circle, #1a0033 0%, #050505 100%);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #ffffff;
+    margin: 0;
+    padding: 20px;
+    min-height: 100vh;
+}
+
+/* Container utama */
+.card {
+    max-width: 600px;
+    margin: 40px auto;
+    background: rgba(20, 20, 20, 0.8);
+    padding: 30px;
+    /* Border gradasi Pink & Biru */
+    border: 3px solid;
+    border-image-slice: 1;
+    border-image-source: linear-gradient(45deg, #ff00ff, #00ffff);
+    /* Dual Shadow: Pink di satu sisi, Biru di sisi lain */
+    box-shadow: -5px -5px 20px rgba(255, 0, 255, 0.4), 
+                5px 5px 20px rgba(0, 255, 255, 0.4);
+    backdrop-filter: blur(5px); /* Efek kaca buram */
+}
+
+/* Header utama */
+h1 {
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 6px;
+    /* Efek Teks Gradasi */
+    background: linear-gradient(to right, #ff00ff, #00ffff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    /* Bayangan teks agar tetap berpendar */
+    filter: drop-shadow(0 0 8px rgba(255, 0, 255, 0.6));
+}
+
+/* Paragraf */
+p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #e0e0e0;
+    border-left: 3px solid #00ffff; /* Aksen garis biru di samping teks */
+    padding-left: 15px;
+}
+
+/* Garis pemisah */
+hr {
+    border: none;
+    height: 2px;
+    /* Gradasi dari Pink ke Biru */
+    background: linear-gradient(90deg, #ff00ff, #00ffff);
+    margin: 25px 0;
+}
+
+/* Greeting */
+small {
+    display: block;
+    font-weight: 900;
+    font-style: italic;
+    text-align: center;
+    color: #00ffff; /* Biru Neon */
+    text-shadow: 0 0 10px #00ffff;
+    margin-top: 20px;
+}
+
+/* Bonus: Efek Hover untuk Card */
+.card:hover {
+    transition: 0.4s;
+    box-shadow: -10px -10px 30px rgba(255, 0, 255, 0.6), 
+                10px 10px 30px rgba(0, 255, 255, 0.6);
+}
